@@ -1,4 +1,5 @@
 import time
+print("holipolicyu")
 
 print("==========\nholiday planer v7\n==========")
 holiday = input("wich holiday*(tropical(173)worildwide(231)")
